@@ -1,0 +1,20 @@
+PORTFOLIO — VERSION CLOUDFLARE
+
+1. Ajoute tes fichiers audio et vidéo dans public/ :
+   - public/Compositions/          Pushing-enough.mp3, apercu-lointain.mp3, a-travers-le-temps-original.mp3,
+                                   a-travers-le-temps-no-voice.mp3, Mouvement.mp3, La-peche-aux-etoiles.mp3
+   - public/oeuvres/               the-rise-and-fall-of-globosome.mp4, trails-of-light.mp4, lost-in-time.mp4
+   - public/reecritures-musicales/ westworld-reprise.mp4, judas-scene-reprise.mp4
+   Les noms doivent être EXACTEMENT ceux-là (majuscules comprises).
+   Chaque fichier doit faire MOINS DE 25 Mo. Sinon, compresse-le avec HandBrake (gratuit) :
+   préréglage "Fast 720p30", puis vérifie la taille.
+
+2. Crée un nouveau dépôt GitHub (ex. portfolio-musique) et glisse le CONTENU de ce dossier
+   (wrangler.jsonc, public, LIRE-MOI.txt) à la racine.
+
+3. Cloudflare : Workers & Pages > Create > Import a repository > portfolio-musique > Deploy.
+   Aucun réglage ni secret à ajouter.
+
+4. Une fois en ligne, remplace dans public/index.html (Rechercher/Remplacer tout)
+   portfoliomusiquealimage.netlify.app  par ta nouvelle adresse (sans https://),
+   pour que l'aperçu des liens partagés fonctionne.
