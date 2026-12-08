@@ -1,0 +1,12 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/oeuvres/*
+  Cache-Control: public, max-age=604800
+
+/reecritures-musicales/*
+  Cache-Control: public, max-age=604800
+
+/Compositions/*
+  Cache-Control: public, max-age=604800

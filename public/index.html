@@ -35,8 +35,10 @@ Un seul fichier HTML contient tout le site. Ouvrez-le avec le Bloc-notes
 (Windows) ou TextEdit en texte brut (Mac), modifiez les textes, enregistrez,
 puis remplacez le fichier sur GitHub (Add file > Upload files) :
 Cloudflare met le site à jour tout seul en une minute environ.
-ATTENTION : chaque fichier doit faire moins de 25 Mo (limite de GitHub
-et de Cloudflare). Compressez les vidéos si besoin (HandBrake, 720p).
+ATTENTION : chaque fichier mis sur GitHub doit faire moins de 25 Mo.
+LES VIDÉOS NE VONT PAS SUR GITHUB : déposez-les dans Cloudflare >
+R2 > portfolio-videos, dans le dossier oeuvres/ ou reecritures-musicales/
+(le chemin dans <source src="..."> doit correspondre).
 
 1. TEXTES : Ctrl+F (ou Cmd+F) pour trouver un texte, puis remplacez-le sans
    toucher à ce qui est entre < >.
@@ -49,7 +51,8 @@ et de Cloudflare). Compressez les vidéos si besoin (HandBrake, 720p).
    chaud : alternez-les pour garder un joli rythme.
 
 3. AJOUTER UNE ŒUVRE (vidéo) : dupliquez un bloc <article class="track-card
-   reveal"> dans "Œuvres". Mettez votre mp4 dans le dossier "oeuvres" et
+   reveal"> dans "Œuvres". Mettez votre mp4 dans le dossier "oeuvres" du
+   stockage R2 "portfolio-videos" (sur Cloudflare) et
    changez le chemin dans <source src="oeuvres/votre-fichier.mp4">.
 
 4. AJOUTER UNE COMPOSITION (audio) : même principe dans "Compositions", avec

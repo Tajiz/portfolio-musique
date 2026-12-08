@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-musique",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/oeuvres/*", "/reecritures-musicales/*"]
+  },
+  "r2_buckets": [
+    { "binding": "VIDEOS", "bucket_name": "portfolio-videos" }
+  ]
+}
